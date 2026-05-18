@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #001f3f, #003366, #00509e);
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        header h1{
+            font-size:45px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+            color:#dbe9ff;
+        }
+
+        nav{
+            margin-top:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#00d9ff;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:20px;
+        }
+
+        .card{
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(8px);
+            padding:30px;
+            margin:25px 0;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .card h2{
+            color:#00e1ff;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            line-height:1.7;
+            color:#f1f1f1;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:rgba(0,0,0,0.3);
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:32px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Jade Bryl Eumague</h1>
+        <p>Activity 4 - Website Deployment Project</p>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Welcome</h2>
+            <p>
+                Welcome to JADE BRYL EUMAGUE Website. This website is created using
+                HTML and CSS and deployed using GitHub Pages.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>About IT Course</h2>
+            <p>
+                Information Technology focuses on web development, programming,
+                networking, database management, and computer systems.
+                Students learn how to create websites and modern technology solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Email:jadebryleeumague@gmail.com</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 JADE BRYL EUMAGUE Website</p>
+    </footer>
+
+</body>
+</html>
